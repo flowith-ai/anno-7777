@@ -1,0 +1,97 @@
+{
+  "signature": "",
+  "tone_preset": "reference",
+  "quality": "draft",
+  "fps": 24,
+  "profiles": {
+    "draft": {
+      "width": 960,
+      "height": 402,
+      "samples": 8,
+      "device": "AUTO",
+      "denoise": true
+    },
+    "final": {
+      "width": 2560,
+      "height": 1072,
+      "samples": 40,
+      "device": "OPTIX",
+      "denoise": true
+    }
+  },
+  "shots": {
+    "S1": {
+      "enabled": true,
+      "seconds": 3,
+      "review_frame": 1,
+      "start": 0.0,
+      "end": 3.0
+    },
+    "S2": {
+      "enabled": true,
+      "seconds": 5.2,
+      "review_frame": 1,
+      "start": 3.0,
+      "end": 8.2
+    },
+    "S3": {
+      "enabled": true,
+      "seconds": 4.7,
+      "review_frame": 1,
+      "start": 8.2,
+      "end": 12.9
+    },
+    "S4": {
+      "enabled": true,
+      "seconds": 4.6,
+      "review_frame": 1,
+      "start": 12.9,
+      "end": 17.5
+    },
+    "S5": {
+      "enabled": true,
+      "seconds": 5.5,
+      "review_frame": 1,
+      "start": 17.5,
+      "end": 23.0
+    },
+    "S6": {
+      "enabled": true,
+      "seconds": 2.5,
+      "review_frame": 1,
+      "start": 23.5,
+      "end": 26.0
+    },
+    "S7": {
+      "enabled": true,
+      "seconds": 2.3,
+      "review_frame": 1,
+      "start": 26.0,
+      "end": 28.3
+    },
+    "S8": {
+      "enabled": true,
+      "seconds": 2.9,
+      "review_frame": 1,
+      "start": 28.3,
+      "end": 31.2
+    }
+  },
+  "motion": {
+    "length": 31.2,
+    "music": "Awe and Abyss (2).mp3",
+    "hits": [
+      3.0,
+      8.2,
+      23.5,
+      26.0
+    ],
+    "silence": [
+      23.0,
+      23.5
+    ],
+    "fade_ms": 80,
+    "cloud_preroll": 0.6,
+    "standard": "960×402 at 24fps, scene deadline motion test"
+  }
+}

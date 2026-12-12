@@ -1,0 +1,3 @@
+# The cache-only template path uses Pillow and the system's FFmpeg/FFprobe.
+# No network is used when these tools are already installed (the Flowith runner has them).
+Pillow>=10.2

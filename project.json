@@ -1,0 +1,157 @@
+{
+  "schema": 1,
+  "title": {
+    "en": "ANNO 7777 · Galactic Empire",
+    "zh": "ANNO 7777 · 银河帝国"
+  },
+  "summary": {
+    "en": "An eight-shot science-fiction film. Change the Latin, Simplified Chinese, or Traditional Chinese title, and render a 2560 × 1072 master offline from the finished shots.",
+    "zh": "八镜头科幻短片。可替换英文、简体中文或繁体中文片名；复用已剪好的镜头，离线输出 2560 × 1072。"
+  },
+  "output": {
+    "kind": "video",
+    "aspectRatios": [
+      "160:67"
+    ],
+    "defaultAspectRatio": "160:67",
+    "seconds": {
+      "min": 31.2,
+      "max": 31.2
+    }
+  },
+  "tools": [
+    {
+      "name": "python",
+      "version": "3.11+"
+    },
+    {
+      "name": "ffmpeg"
+    }
+  ],
+  "models": [],
+  "license": "remix-with-credit",
+  "provenance": {
+    "kind": "original",
+    "sources": [],
+    "assets": [
+      {
+        "kind": "image",
+        "name": "Matte paintings and fleet plates generated with Nano Banana 3 on Flowith, plus the shot clips and stills rendered from them",
+        "path": "assets/upscaled",
+        "license": "CC-BY-4.0"
+      },
+      {
+        "kind": "music",
+        "name": "Awe and Abyss (Suno on Flowith), locked mix; for use inside renders of this film",
+        "path": "assets/approved_motion_audio.m4a",
+        "license": "See CREDITS.md"
+      },
+      {
+        "kind": "font",
+        "name": "Inter and Anno CJK SC / TC (Noto Sans subsets)",
+        "path": "assets/fonts",
+        "license": "OFL-1.1"
+      }
+    ],
+    "changes": [
+      "Native 2560 finish with a camera-only Dyson aperture reveal, matched fleet haze and a reusable title composite.",
+      "S4 hull haze and tower-edge restoration. The fork uses indexed video segments with no plate or compositor dependencies."
+    ]
+  },
+  "preview": {
+    "poster": "review/poster.jpg",
+    "film": "review/final_1920.mp4"
+  },
+  "make": {
+    "inputs": [
+      {
+        "id": "title",
+        "type": "text",
+        "required": false,
+        "ask": "agent_decides",
+        "role": "content",
+        "portrays": [
+          "title"
+        ],
+        "label": {
+          "en": "Title · first line",
+          "zh": "片名 · 第一行"
+        },
+        "hint": "One line of Latin, Simplified Chinese, or Traditional Chinese. Unsupported characters are rejected, and long lines are scaled to fit.",
+        "maxLength": 72,
+        "default": "ANNO 7777"
+      },
+      {
+        "id": "subtitle",
+        "type": "text",
+        "required": false,
+        "ask": "agent_decides",
+        "role": "content",
+        "portrays": [
+          "title"
+        ],
+        "label": {
+          "en": "Title · second line",
+          "zh": "片名 · 第二行"
+        },
+        "hint": "One line of Latin, Simplified Chinese, or Traditional Chinese. Unsupported characters are rejected, and long lines are scaled to fit.",
+        "maxLength": 72,
+        "default": "银河帝国"
+      },
+      {
+        "id": "accent_color",
+        "type": "color",
+        "required": false,
+        "ask": "agent_decides",
+        "role": "style",
+        "portrays": [],
+        "label": {
+          "en": "End-title accent",
+          "zh": "片名点缀色"
+        },
+        "hint": "One #RRGGBB colour for the title rule and a gentle tint in the subtitle only.",
+        "default": "#FFBD76"
+      }
+    ],
+    "stages": [
+      {
+        "id": "master",
+        "title": {
+          "en": "Build the matching film",
+          "zh": "输出同款短片"
+        },
+        "tool": "claude_code_action",
+        "cost": "metered",
+        "does": "From the package defined by TEMPLATE_FILES.txt, run python3 kit/make_same.py once. It reads fork inputs.json as data, applies only title, subtitle and accent_color to film.json, verifies the bundled clip hashes, and builds out/final_2560.mp4 with Pillow and FFmpeg. Hand over out/final_2560.mp4, out/title_2560.png and out/final_qc.json."
+      }
+    ],
+    "rules": {
+      "must": [
+        "Use the two title lines exactly as supplied and fit each to the safe area.",
+        "The output is always 2560 × 1072 at 24 fps. Reuse the source music and the gap at 23 s."
+      ],
+      "avoid": [
+        "Changing the edit, original matte paintings, world, flight paths, music, title typefaces, or fixed credits for a Make the same run.",
+        "Calling any media model or downloading media or fonts.",
+        "Adding any of the REBUILD_FILES.txt assets or compositor dependencies to the title-only fork."
+      ]
+    },
+    "protected": [
+      "assets/master_cache/2560/, its per-shot hashes in segments.json, and the preserved standard title in title_default/",
+      "assets/approved_motion_audio.m4a",
+      "The edit and fixed cut frames in scripts/film_config.py"
+    ],
+    "checks": [
+      {
+        "id": "master-qc",
+        "check": "749 frames at 24 fps; 0 black frames; −14 LUFS and ≤ −1 dBTP; original mix packets",
+        "how": "python3 verify.py final --dir out --master-only (also run internally by make.py; inspect out/final_qc.json)."
+      },
+      {
+        "id": "layout",
+        "check": "Both title lines fit and all glyphs resolve",
+        "how": "Inspect out/title_2560.png and out/title_layout.json. The entry point reports the Unicode code point of unsupported characters before rendering."
+      }
+    ]
+  }
+}

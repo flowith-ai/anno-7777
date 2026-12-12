@@ -1,0 +1,209 @@
+# ANNO 7777 — extra files for a from-plates rebuild
+# Add these to TEMPLATE_FILES.txt. The listed plates and prepared assets remain with the owner.
+# Environment: Python 3.11+, Pillow, NumPy, OpenCV, PyOpenColorIO, FFmpeg/FFprobe (libx264), and Blender's AgX config.
+# Set ANNO_OCIO if the config is not under /opt/blender. The Blender installation, wheels and build caches are not bundled.
+# Original music MP3 and superseded draft scenes are not required. For the approved AAC and rendered clips, see CREDITS.md.
+# OWNER_ONLY: no public redistribution clearance is recorded; keep private unless the rights holder confirms.
+# PROJECT_CODE: see the project entry and CREDITS; this does not license the attached media.
+# bytes	rights status	relative path
+6557888	OWNER_ONLY	assets/fleet/A loose formation of about twelve… (2).png
+6400792	OWNER_ONLY	assets/fleet/A loose formation of about twelve….png
+6585654	OWNER_ONLY	assets/fleet/One colossal original capital starship… (2).png
+6660042	OWNER_ONLY	assets/fleet/One colossal original capital starship….png
+276192	OWNER_ONLY	assets/motion/S6_distance.png
+74698	OWNER_ONLY	assets/photo_motion/S1_planes.png
+2147363	OWNER_ONLY	assets/photo_motion/S1_plate.png
+36087	OWNER_ONLY	assets/photo_motion/S2_planes.png
+84782	OWNER_ONLY	assets/photo_motion/S3_planes.png
+25689	OWNER_ONLY	assets/photo_motion/S4_old_ship_mask.png
+92138	OWNER_ONLY	assets/photo_motion/S4_planes.png
+2223456	OWNER_ONLY	assets/photo_motion/S4_plate.png
+51960	OWNER_ONLY	assets/photo_motion/S4_sky.png
+103646	OWNER_ONLY	assets/photo_motion/S5_foreground.png
+59642	OWNER_ONLY	assets/photo_motion/S5_planes.png
+739403	OWNER_ONLY	assets/photo_motion/S6_lights.png
+75734	OWNER_ONLY	assets/photo_motion/S6_planes.png
+2440740	OWNER_ONLY	assets/photo_motion/S6_plate.png
+78010	OWNER_ONLY	assets/photo_motion/S7_planes.png
+2370833	OWNER_ONLY	assets/photo_motion/S7_plate.png
+268224	OWNER_ONLY	assets/photo_motion/S7_route_rgb.png
+124832	OWNER_ONLY	assets/photo_motion/S7_routes.png
+54725	OWNER_ONLY	assets/photo_motion/S8_planes.png
+2402322	OWNER_ONLY	assets/photo_motion/cloud.png
+830990	OWNER_ONLY	assets/photo_motion/fleet_0.png
+733012	OWNER_ONLY	assets/photo_motion/fleet_1.png
+651565	OWNER_ONLY	assets/photo_motion/fleet_2.png
+552353	OWNER_ONLY	assets/photo_motion/fleet_3.png
+5318	OWNER_ONLY	assets/photo_motion/ships.json
+640	OWNER_ONLY	assets/photo_motion/tiny/000.png
+674	OWNER_ONLY	assets/photo_motion/tiny/001.png
+767	OWNER_ONLY	assets/photo_motion/tiny/002.png
+334	OWNER_ONLY	assets/photo_motion/tiny/003.png
+2945	OWNER_ONLY	assets/photo_motion/tiny/004.png
+505	OWNER_ONLY	assets/photo_motion/tiny/005.png
+724	OWNER_ONLY	assets/photo_motion/tiny/006.png
+675	OWNER_ONLY	assets/photo_motion/tiny/007.png
+700	OWNER_ONLY	assets/photo_motion/tiny/008.png
+823	OWNER_ONLY	assets/photo_motion/tiny/009.png
+3279	OWNER_ONLY	assets/photo_motion/tiny/010.png
+2743	OWNER_ONLY	assets/photo_motion/tiny/011.png
+2199	OWNER_ONLY	assets/photo_motion/tiny/012.png
+3547	OWNER_ONLY	assets/photo_motion/tiny/013.png
+906	OWNER_ONLY	assets/photo_motion/tiny/014.png
+3052	OWNER_ONLY	assets/photo_motion/tiny/015.png
+2519	OWNER_ONLY	assets/photo_motion/tiny/016.png
+561	OWNER_ONLY	assets/photo_motion/tiny/017.png
+654	OWNER_ONLY	assets/photo_motion/tiny/018.png
+945	OWNER_ONLY	assets/photo_motion/tiny/019.png
+941	OWNER_ONLY	assets/photo_motion/tiny/020.png
+1277	OWNER_ONLY	assets/photo_motion/tiny/021.png
+2397	OWNER_ONLY	assets/photo_motion/tiny/022.png
+623	OWNER_ONLY	assets/photo_motion/tiny/023.png
+832	OWNER_ONLY	assets/photo_motion/tiny/024.png
+1026	OWNER_ONLY	assets/photo_motion/tiny/025.png
+686	OWNER_ONLY	assets/photo_motion/tiny/026.png
+646	OWNER_ONLY	assets/photo_motion/tiny/027.png
+606	OWNER_ONLY	assets/photo_motion/tiny/028.png
+616	OWNER_ONLY	assets/photo_motion/tiny/029.png
+1292	OWNER_ONLY	assets/photo_motion/tiny/030.png
+2028	OWNER_ONLY	assets/photo_motion/tiny/031.png
+1122	OWNER_ONLY	assets/photo_motion/tiny/032.png
+999	OWNER_ONLY	assets/photo_motion/tiny/033.png
+1084	OWNER_ONLY	assets/photo_motion/tiny/034.png
+1104	OWNER_ONLY	assets/photo_motion/tiny/035.png
+1231	OWNER_ONLY	assets/photo_motion/tiny/036.png
+1185	OWNER_ONLY	assets/photo_motion/tiny/037.png
+535	OWNER_ONLY	assets/photo_motion/tiny/038.png
+1279	OWNER_ONLY	assets/photo_motion/tiny/039.png
+1376	OWNER_ONLY	assets/photo_motion/tiny/040.png
+993	OWNER_ONLY	assets/photo_motion/tiny/041.png
+867	OWNER_ONLY	assets/photo_motion/tiny/042.png
+788	OWNER_ONLY	assets/photo_motion/tiny/043.png
+782	OWNER_ONLY	assets/photo_motion/tiny/044.png
+876	OWNER_ONLY	assets/photo_motion/tiny/045.png
+3220	OWNER_ONLY	assets/photo_motion/tiny/046.png
+442	OWNER_ONLY	assets/photo_motion/tiny/047.png
+851	OWNER_ONLY	assets/photo_motion/tiny/048.png
+532	OWNER_ONLY	assets/photo_motion/tiny/049.png
+791	OWNER_ONLY	assets/photo_motion/tiny/050.png
+1897	OWNER_ONLY	assets/photo_motion/tiny/051.png
+2829	OWNER_ONLY	assets/photo_motion/tiny/052.png
+1879	OWNER_ONLY	assets/photo_motion/tiny/053.png
+615	OWNER_ONLY	assets/photo_motion/tiny/054.png
+1219	OWNER_ONLY	assets/photo_motion/tiny/055.png
+2657	OWNER_ONLY	assets/photo_motion/tiny/056.png
+1917	OWNER_ONLY	assets/photo_motion/tiny/057.png
+1719	OWNER_ONLY	assets/photo_motion/tiny/058.png
+2626	OWNER_ONLY	assets/photo_motion/tiny/059.png
+1482	OWNER_ONLY	assets/photo_motion/tiny/060.png
+1182	OWNER_ONLY	assets/photo_motion/tiny/061.png
+1249	OWNER_ONLY	assets/photo_motion/tiny/062.png
+2542	OWNER_ONLY	assets/photo_motion/tiny/063.png
+2654	OWNER_ONLY	assets/photo_motion/tiny/064.png
+2558	OWNER_ONLY	assets/photo_motion/tiny/065.png
+1284	OWNER_ONLY	assets/photo_motion/tiny/066.png
+656	OWNER_ONLY	assets/photo_motion/tiny/067.png
+2318	OWNER_ONLY	assets/photo_motion/tiny/068.png
+1560	OWNER_ONLY	assets/photo_motion/tiny/069.png
+1835	OWNER_ONLY	assets/photo_motion/tiny/070.png
+569	OWNER_ONLY	assets/photo_motion/tiny/071.png
+806	OWNER_ONLY	assets/photo_motion/tiny/072.png
+736	OWNER_ONLY	assets/photo_motion/tiny/073.png
+1653	OWNER_ONLY	assets/photo_motion/tiny/074.png
+2256	OWNER_ONLY	assets/photo_motion/tiny/075.png
+3159	OWNER_ONLY	assets/photo_motion/tiny/076.png
+1820	OWNER_ONLY	assets/photo_motion/tiny/077.png
+1685	OWNER_ONLY	assets/photo_motion/tiny/078.png
+741	OWNER_ONLY	assets/photo_motion/tiny/079.png
+1239	OWNER_ONLY	assets/photo_motion/tiny/080.png
+1299	OWNER_ONLY	assets/photo_motion/tiny/081.png
+1098	OWNER_ONLY	assets/photo_motion/tiny/082.png
+1172	OWNER_ONLY	assets/photo_motion/tiny/083.png
+2039	OWNER_ONLY	assets/photo_motion/tiny/084.png
+2177	OWNER_ONLY	assets/photo_motion/tiny/085.png
+571	OWNER_ONLY	assets/photo_motion/tiny/086.png
+556	OWNER_ONLY	assets/photo_motion/tiny/087.png
+668	OWNER_ONLY	assets/photo_motion/tiny/088.png
+1063	OWNER_ONLY	assets/photo_motion/tiny/089.png
+546	OWNER_ONLY	assets/photo_motion/tiny/090.png
+611	OWNER_ONLY	assets/photo_motion/tiny/091.png
+464	OWNER_ONLY	assets/photo_motion/tiny/092.png
+779	OWNER_ONLY	assets/photo_motion/tiny/093.png
+557	OWNER_ONLY	assets/photo_motion/tiny/094.png
+570	OWNER_ONLY	assets/photo_motion/tiny/095.png
+2130	OWNER_ONLY	assets/photo_motion/tiny/096.png
+618	OWNER_ONLY	assets/photo_motion/tiny/097.png
+2111	OWNER_ONLY	assets/photo_motion/tiny/098.png
+544	OWNER_ONLY	assets/photo_motion/tiny/099.png
+1245	OWNER_ONLY	assets/photo_motion/tiny/100.png
+2041	OWNER_ONLY	assets/photo_motion/tiny/101.png
+2142	OWNER_ONLY	assets/photo_motion/tiny/102.png
+1175	OWNER_ONLY	assets/photo_motion/tiny/103.png
+1051	OWNER_ONLY	assets/photo_motion/tiny/104.png
+1284	OWNER_ONLY	assets/photo_motion/tiny/105.png
+1977	OWNER_ONLY	assets/photo_motion/tiny/106.png
+1971	OWNER_ONLY	assets/photo_motion/tiny/107.png
+2061	OWNER_ONLY	assets/photo_motion/tiny/108.png
+920	OWNER_ONLY	assets/photo_motion/tiny/109.png
+930	OWNER_ONLY	assets/photo_motion/tiny/110.png
+488	OWNER_ONLY	assets/photo_motion/tiny/111.png
+853	OWNER_ONLY	assets/photo_motion/tiny/112.png
+573	OWNER_ONLY	assets/photo_motion/tiny/113.png
+843	OWNER_ONLY	assets/photo_motion/tiny/114.png
+658	OWNER_ONLY	assets/photo_motion/tiny/115.png
+981	OWNER_ONLY	assets/photo_motion/tiny/116.png
+826	OWNER_ONLY	assets/photo_motion/tiny/117.png
+511	OWNER_ONLY	assets/photo_motion/tiny/118.png
+1801	OWNER_ONLY	assets/photo_motion/tiny/119.png
+393	OWNER_ONLY	assets/photo_motion/tiny/120.png
+2083	OWNER_ONLY	assets/photo_motion/tiny/121.png
+2681	OWNER_ONLY	assets/photo_motion/tiny/122.png
+1940	OWNER_ONLY	assets/photo_motion/tiny/123.png
+1412	OWNER_ONLY	assets/photo_motion/tiny/124.png
+1460	OWNER_ONLY	assets/photo_motion/tiny/125.png
+1601	OWNER_ONLY	assets/photo_motion/tiny/126.png
+876	OWNER_ONLY	assets/photo_motion/tiny/127.png
+840	OWNER_ONLY	assets/photo_motion/tiny/128.png
+831	OWNER_ONLY	assets/photo_motion/tiny/129.png
+547	OWNER_ONLY	assets/photo_motion/tiny/130.png
+840	OWNER_ONLY	assets/photo_motion/tiny/131.png
+509	OWNER_ONLY	assets/photo_motion/tiny/132.png
+488	OWNER_ONLY	assets/photo_motion/tiny/133.png
+1296	OWNER_ONLY	assets/photo_motion/tiny/134.png
+1227	OWNER_ONLY	assets/photo_motion/tiny/135.png
+1347	OWNER_ONLY	assets/photo_motion/tiny/136.png
+1274	OWNER_ONLY	assets/photo_motion/tiny/137.png
+1275	OWNER_ONLY	assets/photo_motion/tiny/138.png
+672	OWNER_ONLY	assets/photo_motion/tiny/139.png
+1092	OWNER_ONLY	assets/photo_motion/tiny/140.png
+823	OWNER_ONLY	assets/photo_motion/tiny/141.png
+570	OWNER_ONLY	assets/photo_motion/tiny/142.png
+512	OWNER_ONLY	assets/photo_motion/tiny/143.png
+509	OWNER_ONLY	assets/photo_motion/tiny/144.png
+488	OWNER_ONLY	assets/photo_motion/tiny/145.png
+1296	OWNER_ONLY	assets/photo_motion/tiny/146.png
+1227	OWNER_ONLY	assets/photo_motion/tiny/147.png
+1347	OWNER_ONLY	assets/photo_motion/tiny/148.png
+1274	OWNER_ONLY	assets/photo_motion/tiny/149.png
+1275	OWNER_ONLY	assets/photo_motion/tiny/150.png
+672	OWNER_ONLY	assets/photo_motion/tiny/151.png
+1092	OWNER_ONLY	assets/photo_motion/tiny/152.png
+823	OWNER_ONLY	assets/photo_motion/tiny/153.png
+570	OWNER_ONLY	assets/photo_motion/tiny/154.png
+512	OWNER_ONLY	assets/photo_motion/tiny/155.png
+8771239	OWNER_ONLY	assets/upscaled/A partially built Dyson shell around a… · upscaled.png
+5800811	OWNER_ONLY	assets/upscaled/A spiral galaxy seen at an angle from… · upscaled.png
+6141975	OWNER_ONLY	assets/upscaled/Breaking out beneath a vast cloud deck… · upscaled.png
+5534207	OWNER_ONLY	assets/upscaled/Extreme close view along the dark… · upscaled.png
+6989228	OWNER_ONLY	assets/upscaled/From high orbit, a planet completely… · upscaled.png
+6994621	OWNER_ONLY	assets/upscaled/Looking down a ceremonial avenue lined… · upscaled.png
+6423551	OWNER_ONLY	assets/upscaled/Low aerial shot skimming above the… · upscaled.png
+3584920	OWNER_ONLY	assets/upscaled/Minimal dark frame for a title card-… · upscaled.png
+105	PROJECT_CODE	requirements-motion.txt
+1702	PROJECT_CODE	scripts/edit_settings.json
+4471	PROJECT_CODE	scripts/photo_motion/master_assets.py
+15321	PROJECT_CODE	scripts/photo_motion/prepare.py
+19991	PROJECT_CODE	scripts/photo_motion/render.py
+4051	PROJECT_CODE	scripts/photo_motion/shot.py
+9120	PROJECT_CODE	scripts/review_v3/fleet.py
+4073	PROJECT_CODE	scripts/review_v3/reveal.py

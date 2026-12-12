@@ -1,0 +1,43 @@
+# ANNO 7777 — exact fork payload; run kit/export_fork.py to copy it.
+# Total files: 0037; total bytes: 000217314593; largest file bytes: 000061612204.
+# Preview film: review/final_1920.mp4 (45,568,509 bytes).
+# Files are listed below as exact bytes and paths; sizes include this inventory.
+# See CREDITS.md for the terms of the bundled artwork, fonts and audio.
+# bytes	relative path
+000000000111	.gitignore
+000000002234	CREDITS.md
+000000001226	LICENSE
+000000000839	PROJECT.md
+000000003565	README.md
+000000011026	REBUILD_FILES.txt
+000000001756	TEMPLATE_FILES.txt
+000001163063	assets/approved_motion_audio.m4a
+000004578716	assets/fonts/AnnoCJK-SC.ttf
+000009672136	assets/fonts/AnnoCJK-TC.ttf
+000000612020	assets/fonts/Inter-Light.otf
+000000609600	assets/fonts/Inter-Regular.otf
+000000004126	assets/fonts/OFL-Inter.txt
+000000004388	assets/fonts/OFL-NotoSansSC.txt
+000007538107	assets/master_cache/2560/S1.mp4
+000016269708	assets/master_cache/2560/S2.mp4
+000010941619	assets/master_cache/2560/S3.mp4
+000013730582	assets/master_cache/2560/S4.mp4
+000022430142	assets/master_cache/2560/S5.mp4
+000009868633	assets/master_cache/2560/S6.mp4
+000005856977	assets/master_cache/2560/S7.mp4
+000061612204	assets/master_cache/2560/S8_clean.mp4
+000000002365	assets/master_cache/segments.json
+000004411062	assets/master_cache/title_default/S8_2560.mp4
+000000009295	assets/master_cache/title_default/title.json
+000000000086	film.json
+000000001643	kit/export_fork.py
+000000001325	kit/make_same.py
+000000015437	make.py
+000000005384	project.json
+000000000180	requirements-final.txt
+000045568509	review/final_1920.mp4
+000000752397	review/poster.jpg
+000001618666	review/title_2560.png
+000000005773	scripts/end_title.py
+000000002030	scripts/film_config.py
+000000007663	verify.py

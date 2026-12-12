@@ -1,0 +1,482 @@
+{
+  "key": "dc987684e8a631928aa5b9866e9d0023e4352b92b455841e440eee9bf0146a75",
+  "clips": {
+    "2560": "269c9208cd04e0224ef3cd29ebd305a9d130af112765723aac526da525588cb5",
+    "1920": "05f1c457bb8697adb9c6657949de17a1462be2520db1af4a90f3df511e98678f"
+  },
+  "layout": [
+    {
+      "text": "ANNO 7777",
+      "size_px": 120,
+      "ink_bounds": [
+        892,
+        203,
+        1668,
+        292
+      ],
+      "glyphs": [
+        {
+          "text": "A",
+          "font": "Inter",
+          "baseline": 291
+        },
+        {
+          "text": "N",
+          "font": "Inter",
+          "baseline": 291
+        },
+        {
+          "text": "N",
+          "font": "Inter",
+          "baseline": 291
+        },
+        {
+          "text": "O",
+          "font": "Inter",
+          "baseline": 291
+        },
+        {
+          "text": " ",
+          "font": "Inter",
+          "baseline": 291
+        },
+        {
+          "text": "7",
+          "font": "Inter",
+          "baseline": 291
+        },
+        {
+          "text": "7",
+          "font": "Inter",
+          "baseline": 291
+        },
+        {
+          "text": "7",
+          "font": "Inter",
+          "baseline": 291
+        },
+        {
+          "text": "7",
+          "font": "Inter",
+          "baseline": 291
+        }
+      ]
+    },
+    {
+      "text": "银河帝国",
+      "size_px": 45,
+      "ink_bounds": [
+        1171,
+        337,
+        1389,
+        381
+      ],
+      "glyphs": [
+        {
+          "text": "银",
+          "font": "Noto Sans SC",
+          "baseline": 376
+        },
+        {
+          "text": "河",
+          "font": "Noto Sans SC",
+          "baseline": 376
+        },
+        {
+          "text": "帝",
+          "font": "Noto Sans SC",
+          "baseline": 376
+        },
+        {
+          "text": "国",
+          "font": "Noto Sans SC",
+          "baseline": 376
+        }
+      ]
+    },
+    {
+      "text": "Made with Codex · GPT-6.3 Astra on Flowith",
+      "size_px": 23,
+      "ink_bounds": [
+        1022,
+        446,
+        1538,
+        464
+      ],
+      "glyphs": [
+        {
+          "text": "M",
+          "font": "Inter",
+          "baseline": 464
+        },
+        {
+          "text": "a",
+          "font": "Inter",
+          "baseline": 464
+        },
+        {
+          "text": "d",
+          "font": "Inter",
+          "baseline": 464
+        },
+        {
+          "text": "e",
+          "font": "Inter",
+          "baseline": 464
+        },
+        {
+          "text": " ",
+          "font": "Inter",
+          "baseline": 464
+        },
+        {
+          "text": "w",
+          "font": "Inter",
+          "baseline": 464
+        },
+        {
+          "text": "i",
+          "font": "Inter",
+          "baseline": 464
+        },
+        {
+          "text": "t",
+          "font": "Inter",
+          "baseline": 464
+        },
+        {
+          "text": "h",
+          "font": "Inter",
+          "baseline": 464
+        },
+        {
+          "text": " ",
+          "font": "Inter",
+          "baseline": 464
+        },
+        {
+          "text": "C",
+          "font": "Inter",
+          "baseline": 464
+        },
+        {
+          "text": "o",
+          "font": "Inter",
+          "baseline": 464
+        },
+        {
+          "text": "d",
+          "font": "Inter",
+          "baseline": 464
+        },
+        {
+          "text": "e",
+          "font": "Inter",
+          "baseline": 464
+        },
+        {
+          "text": "x",
+          "font": "Inter",
+          "baseline": 464
+        },
+        {
+          "text": " ",
+          "font": "Inter",
+          "baseline": 464
+        },
+        {
+          "text": "·",
+          "font": "Inter",
+          "baseline": 464
+        },
+        {
+          "text": " ",
+          "font": "Inter",
+          "baseline": 464
+        },
+        {
+          "text": "G",
+          "font": "Inter",
+          "baseline": 464
+        },
+        {
+          "text": "P",
+          "font": "Inter",
+          "baseline": 464
+        },
+        {
+          "text": "T",
+          "font": "Inter",
+          "baseline": 464
+        },
+        {
+          "text": "-",
+          "font": "Inter",
+          "baseline": 464
+        },
+        {
+          "text": "6",
+          "font": "Inter",
+          "baseline": 464
+        },
+        {
+          "text": ".",
+          "font": "Inter",
+          "baseline": 464
+        },
+        {
+          "text": "3",
+          "font": "Inter",
+          "baseline": 464
+        },
+        {
+          "text": " ",
+          "font": "Inter",
+          "baseline": 464
+        },
+        {
+          "text": "A",
+          "font": "Inter",
+          "baseline": 464
+        },
+        {
+          "text": "s",
+          "font": "Inter",
+          "baseline": 464
+        },
+        {
+          "text": "t",
+          "font": "Inter",
+          "baseline": 464
+        },
+        {
+          "text": "r",
+          "font": "Inter",
+          "baseline": 464
+        },
+        {
+          "text": "a",
+          "font": "Inter",
+          "baseline": 464
+        },
+        {
+          "text": " ",
+          "font": "Inter",
+          "baseline": 464
+        },
+        {
+          "text": "o",
+          "font": "Inter",
+          "baseline": 464
+        },
+        {
+          "text": "n",
+          "font": "Inter",
+          "baseline": 464
+        },
+        {
+          "text": " ",
+          "font": "Inter",
+          "baseline": 464
+        },
+        {
+          "text": "F",
+          "font": "Inter",
+          "baseline": 464
+        },
+        {
+          "text": "l",
+          "font": "Inter",
+          "baseline": 464
+        },
+        {
+          "text": "o",
+          "font": "Inter",
+          "baseline": 464
+        },
+        {
+          "text": "w",
+          "font": "Inter",
+          "baseline": 464
+        },
+        {
+          "text": "i",
+          "font": "Inter",
+          "baseline": 464
+        },
+        {
+          "text": "t",
+          "font": "Inter",
+          "baseline": 464
+        },
+        {
+          "text": "h",
+          "font": "Inter",
+          "baseline": 464
+        }
+      ]
+    },
+    {
+      "text": "Matte paintings: Nano Banana 3",
+      "size_px": 21,
+      "ink_bounds": [
+        1109,
+        479,
+        1451,
+        501
+      ],
+      "glyphs": [
+        {
+          "text": "M",
+          "font": "Inter",
+          "baseline": 496
+        },
+        {
+          "text": "a",
+          "font": "Inter",
+          "baseline": 496
+        },
+        {
+          "text": "t",
+          "font": "Inter",
+          "baseline": 496
+        },
+        {
+          "text": "t",
+          "font": "Inter",
+          "baseline": 496
+        },
+        {
+          "text": "e",
+          "font": "Inter",
+          "baseline": 496
+        },
+        {
+          "text": " ",
+          "font": "Inter",
+          "baseline": 496
+        },
+        {
+          "text": "p",
+          "font": "Inter",
+          "baseline": 496
+        },
+        {
+          "text": "a",
+          "font": "Inter",
+          "baseline": 496
+        },
+        {
+          "text": "i",
+          "font": "Inter",
+          "baseline": 496
+        },
+        {
+          "text": "n",
+          "font": "Inter",
+          "baseline": 496
+        },
+        {
+          "text": "t",
+          "font": "Inter",
+          "baseline": 496
+        },
+        {
+          "text": "i",
+          "font": "Inter",
+          "baseline": 496
+        },
+        {
+          "text": "n",
+          "font": "Inter",
+          "baseline": 496
+        },
+        {
+          "text": "g",
+          "font": "Inter",
+          "baseline": 496
+        },
+        {
+          "text": "s",
+          "font": "Inter",
+          "baseline": 496
+        },
+        {
+          "text": ":",
+          "font": "Inter",
+          "baseline": 496
+        },
+        {
+          "text": " ",
+          "font": "Inter",
+          "baseline": 496
+        },
+        {
+          "text": "N",
+          "font": "Inter",
+          "baseline": 496
+        },
+        {
+          "text": "a",
+          "font": "Inter",
+          "baseline": 496
+        },
+        {
+          "text": "n",
+          "font": "Inter",
+          "baseline": 496
+        },
+        {
+          "text": "o",
+          "font": "Inter",
+          "baseline": 496
+        },
+        {
+          "text": " ",
+          "font": "Inter",
+          "baseline": 496
+        },
+        {
+          "text": "B",
+          "font": "Inter",
+          "baseline": 496
+        },
+        {
+          "text": "a",
+          "font": "Inter",
+          "baseline": 496
+        },
+        {
+          "text": "n",
+          "font": "Inter",
+          "baseline": 496
+        },
+        {
+          "text": "a",
+          "font": "Inter",
+          "baseline": 496
+        },
+        {
+          "text": "n",
+          "font": "Inter",
+          "baseline": 496
+        },
+        {
+          "text": "a",
+          "font": "Inter",
+          "baseline": 496
+        },
+        {
+          "text": " ",
+          "font": "Inter",
+          "baseline": 496
+        },
+        {
+          "text": "3",
+          "font": "Inter",
+          "baseline": 496
+        }
+      ]
+    }
+  ]
+}

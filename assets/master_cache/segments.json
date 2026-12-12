@@ -1,0 +1,65 @@
+{
+  "S1": {
+    "input_sha256": "47e8733f4605315e71fa2a6a4506b708a7d841d980c8d80d4318a135aaaa24d4",
+    "clips": {
+      "2560": "7b5c3e671ead2190e6a2b21ea0e33ec39fcd113ace38bbb6505e0ae4ae29f06b",
+      "1920": "5efcc36e869819131375476834900069a37ce59c2ee135ddf58f33e335237ad4"
+    },
+    "frames": 72
+  },
+  "S2": {
+    "input_sha256": "f823e02b08f3d6ce3810c59745b716ad9704eeb638d5b5d8302f4c133d289568",
+    "clips": {
+      "2560": "920ebe1c5b287e0bebd4b5f84f0715abb47c81eba6dbb20017e62e10e61795a8",
+      "1920": "e22f63cf8d3ecbb06d6052b36cdcb976bb463509c1acf77f116cdd642237ed32"
+    },
+    "frames": 125
+  },
+  "S3": {
+    "input_sha256": "3aa8c46a4b6c35dc01835e6a3612f718a817e961a9964758230feacd022f5d43",
+    "clips": {
+      "2560": "b78ce1fed400206ea84d371ab60f2d816862e2c2df4d4a8c924dc2d5a1f22bed",
+      "1920": "e1b3517b247e551b11501a8ed4e34ce5c95f43801eec71c56181e1fb7175dc61"
+    },
+    "frames": 113
+  },
+  "S4": {
+    "input_sha256": "95e8d536a9fb177a65c780d91ec2cbbf24e7fe642e665e271de0f1f8408f5914",
+    "clips": {
+      "2560": "d89d5f4979e548bd589256f9fa4f2fd3c7e24a4b2146eafd96fe16dd0e148f19",
+      "1920": "572ce801b298be3758b57f76f91d01a6080bb768ae1d3eeefa4229d82c3803a7"
+    },
+    "frames": 110
+  },
+  "S5": {
+    "input_sha256": "cd2c03a64fcb1f5f5ec444901d536fcfbe23046d47041a1a3a4a2f0131dab8aa",
+    "clips": {
+      "2560": "682861c87ea38d62fc083d9c32c25e1795d36bfc58723bee1443da12d477d9ef",
+      "1920": "c5f66cd47831829686ffff13802f92c5dedfaedb0548f92b87ba356c39688a20"
+    },
+    "frames": 144
+  },
+  "S6": {
+    "input_sha256": "3bda29eecae3ceefbab6b1597ff30370303292cef9bce76d070c65cbc9d68859",
+    "clips": {
+      "2560": "0db968fa29b456d639e32a79f385732810d13d9e015b3327c1bc7a284329f616",
+      "1920": "dc66821225f42b45087221140933b2738124a1eedddfb40b61fa391c5304b413"
+    },
+    "frames": 60
+  },
+  "S7": {
+    "input_sha256": "51339285079075a3176a5a250006a02c0ed14f243fa04542ee89314d2b454c7f",
+    "clips": {
+      "2560": "8a44fbaf9cf019066a20fe765450a024b9c1fc7423fa89152f8e94bef1299e25",
+      "1920": "d8ab41304c961b6f5aee1c1f41691b7e0a7bdcf263f75a33fd184317b8c5d4e2"
+    },
+    "frames": 55
+  },
+  "S8": {
+    "input_sha256": "e055dd9817e647f5de7c45b24dc81e7195d9d61e142d786f1c0a3f78bcecb4ea",
+    "clips": {
+      "2560": "1b42df00007916eec5174ebce403e37bc36d8f7c9f49c6c9471bd782860928cd"
+    },
+    "frames": 70
+  }
+}
