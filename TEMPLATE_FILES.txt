@@ -1,5 +1,5 @@
 # ANNO 7777 — exact fork payload; run kit/export_fork.py to copy it.
-# Total files: 0037; total bytes: 000217314593; largest file bytes: 000061612204.
+# Total files: 0037; total bytes: 000217314936; largest file bytes: 000061612204.
 # Preview film: review/final_1920.mp4 (45,568,509 bytes).
 # Files are listed below as exact bytes and paths; sizes include this inventory.
 # See CREDITS.md for the terms of the bundled artwork, fonts and audio.
@@ -33,7 +33,7 @@
 000000001643	kit/export_fork.py
 000000001325	kit/make_same.py
 000000015437	make.py
-000000005384	project.json
+000000005727	project.json
 000000000180	requirements-final.txt
 000045568509	review/final_1920.mp4
 000000752397	review/poster.jpg

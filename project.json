@@ -22,7 +22,7 @@
   "tools": [
     {
       "name": "python",
-      "version": "3.11+"
+      "version": "3.11"
     },
     {
       "name": "ffmpeg"
@@ -36,15 +36,15 @@
     "assets": [
       {
         "kind": "image",
-        "name": "Matte paintings and fleet plates generated with Nano Banana 3 on Flowith, plus the shot clips and stills rendered from them",
+        "name": "Matte paintings and fleet plates by Nano Banana 3 on Flowith, and the clips rendered from them",
         "path": "assets/upscaled",
         "license": "CC-BY-4.0"
       },
       {
         "kind": "music",
-        "name": "Awe and Abyss (Suno on Flowith), locked mix; for use inside renders of this film",
+        "name": "Awe and Abyss (Suno on Flowith), locked mix; for renders of this film only",
         "path": "assets/approved_motion_audio.m4a",
-        "license": "See CREDITS.md"
+        "license": "remix-with-credit"
       },
       {
         "kind": "font",
@@ -71,7 +71,7 @@
         "ask": "agent_decides",
         "role": "content",
         "portrays": [
-          "title"
+          "headline"
         ],
         "label": {
           "en": "Title · first line",
@@ -88,7 +88,7 @@
         "ask": "agent_decides",
         "role": "content",
         "portrays": [
-          "title"
+          "tagline"
         ],
         "label": {
           "en": "Title · second line",
@@ -104,7 +104,9 @@
         "required": false,
         "ask": "agent_decides",
         "role": "style",
-        "portrays": [],
+        "portrays": [
+          "brand_color"
+        ],
         "label": {
           "en": "End-title accent",
           "zh": "片名点缀色"
@@ -151,7 +153,13 @@
         "id": "layout",
         "check": "Both title lines fit and all glyphs resolve",
         "how": "Inspect out/title_2560.png and out/title_layout.json. The entry point reports the Unicode code point of unsupported characters before rendering."
+      },
+      {
+        "id": "clips",
+        "check": "Every reused shot clip matches its recorded hash and the cut stays at 749 frames",
+        "how": "make.py --cache-only stops and names the shot if a clip in assets/master_cache is missing or changed; out/final_build.json lists the segments used."
       }
-    ]
+    ],
+    "category": "brand-motion"
   }
 }
