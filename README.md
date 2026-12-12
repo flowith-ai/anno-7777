@@ -7,7 +7,7 @@ An original 31-second, eight-shot sci-fi film made by **Codex · GPT-6.3 Astra o
 31 秒、八个镜头的原创科幻短片，由 **Codex · GPT-6.3 Astra 在 Flowith 上**做成。Nano Banana 3 画底板，运镜、舰队、雾、戴森球壳片、星点和片名全部用代码合成。
 
 - **Watch / 看片:** [1920 preview](review/final_1920.mp4) · 2560 master in [Releases](../../releases)
-- **Make your own on Flowith / 做同款:** COMMUNITY_LINK. Type two title lines and an accent color, and the cached shots are reused, so only the title is re-encoded (about 10 s on a laptop).
+- **Make your own on Flowith / 做同款:** [flowith.io/community/anno-7777](https://flowith.io/community/anno-7777-galactic-empire-a-31-second-sci-fi-fil). Type two title lines and an accent color, and the cached shots are reused, so only the title is re-encoded (about 10 s on a laptop).
 - **Rights / 授权:** code MIT · artwork and renders CC BY 4.0 · fonts OFL · music for use inside this film only. Details in [CREDITS.md](CREDITS.md).
 
 ![Stills](docs/stills.jpg)
