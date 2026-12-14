@@ -1,6 +1,6 @@
 # Orbital Ascent — exact community template inventory (decimal byte counts).
 # Copy with python3 kit/export_fork.py /path/to/empty-folder.
-# Files: 0066; total bytes: 000204064469; largest file: 000070308141 bytes.
+# Files: 0066; total bytes: 000226506323; largest file: 000084948717 bytes.
 # bytes	relative path
 000000000048	.gitignore
 000000001346	CREDITS.md
@@ -14,7 +14,7 @@
 000003789140	assets/fonts/OrbitalTitleHan-SC.otf
 000003815312	assets/fonts/OrbitalTitleHan-TC.otf
 000070308141	assets/master_cache/2560/S1.mp4
-000065562895	assets/master_cache/2560/S2.mp4
+000084948717	assets/master_cache/2560/S2.mp4
 000014586939	assets/master_cache/2560/S3.mp4
 000011622327	assets/master_cache/2560/S4_clean.mp4
 000000002173	assets/master_cache/segments.json
@@ -59,9 +59,9 @@
 000000007306	make.py
 000000005956	project.json
 000000000115	requirements-final.txt
-000020400538	review/final_1920.mp4
+000023456571	review/final_1920.mp4
 000000102845	review/poster.jpg
-000000002111	review/template_test.json
+000000002110	review/template_test.json
 000001091553	review/title_2560.png
 000000135495	review/title_tests.jpg
 000000009276	scripts/end_title.py

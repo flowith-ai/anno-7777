@@ -6,7 +6,7 @@
   "frames": 2880,
   "approved_source": {
     "title": "ANNO 7777 · 银河帝国 — Orbital Ascent",
-    "sha256": "fdfd51cac3310fa655cb663f6de770b93c8d2981fbbc5ae3ca7ac8b425ab5570"
+    "sha256": "44c07006db12d067bfcee4b47866dfb72c643a672797c0e569a59fba771ec53c"
   },
   "default_controls": {
     "title": "ANNO 7777",
@@ -28,9 +28,9 @@
       "end": 2448,
       "frames": 1128,
       "file": "assets/master_cache/2560/S2.mp4",
-      "bytes": 65562895,
-      "sha256": "f2b0c7f28a2f5b01d02a83cd0fe68af79711d739ce6fe9545c74ba14fbc497eb",
-      "packet_sha256": "0ae76795c7b499f1eb5bc9b1ba83db560f41b744a0ecc53b5d3791292adce271"
+      "bytes": 84948717,
+      "sha256": "7d1ed809ff30358ebe6d0eee94dbd23ad9b23181d45d5afc1abfd90563034be9",
+      "packet_sha256": "1db0a16ede5048a5745d39805f2e004ac5da709f3af063951340dc369182f047"
     },
     "S3": {
       "start": 2448,

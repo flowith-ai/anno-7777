@@ -5,7 +5,7 @@
       "subtitle": "A VOYAGE BEYOND THE RIM",
       "accent_color": "#79CBD7"
     },
-    "runtime_seconds": 41.656,
+    "runtime_seconds": 25.489,
     "locked_picture_packets": 2698,
     "locked_aac_packets": 5626,
     "frames": 2880,
@@ -14,7 +14,7 @@
     "faces": [
       "DejaVu Sans"
     ],
-    "video_sha256": "fbd2ae9c52f7aec5452a3c1912af12c614c3e81510a1d8ad1617a4cbf54ae95f"
+    "video_sha256": "e13ee66979760f3b45f94e86fbc18f9a1745518454ee15507970f1302aab042a"
   },
   "chinese_sc_and_tc": {
     "controls": {
@@ -22,7 +22,7 @@
       "subtitle": "銀河紀元",
       "accent_color": "#E8AB66"
     },
-    "runtime_seconds": 40.364,
+    "runtime_seconds": 25.926,
     "locked_picture_packets": 2698,
     "locked_aac_packets": 5626,
     "frames": 2880,
@@ -32,7 +32,7 @@
       "Noto Sans CJK SC",
       "Noto Sans CJK TC"
     ],
-    "video_sha256": "e1de562af2721c32707ccae41b18d5584e8c0e9e83ee06a8a7e58f2f5b5d1e32"
+    "video_sha256": "a431c1b4a177c2ad5269dbb9a90b736ca86271e807a63b7272591938888eb8b8"
   },
   "approved_default": {
     "controls": {
@@ -40,7 +40,7 @@
       "subtitle": "银河帝国",
       "accent_color": "#B89F84"
     },
-    "runtime_seconds": 34.366,
+    "runtime_seconds": 26.336,
     "locked_picture_packets": 2880,
     "locked_aac_packets": 5626,
     "frames": 2880,
@@ -50,7 +50,7 @@
       "DejaVu Sans",
       "Noto Sans CJK SC"
     ],
-    "video_sha256": "36586b3924361e7838b112f1362704725420deaea4a71f6cec4d9de5d082eb3c"
+    "video_sha256": "44c07006db12d067bfcee4b47866dfb72c643a672797c0e569a59fba771ec53c"
   },
   "unsupported_glyph": {
     "input": "U+1F6F8",
@@ -61,8 +61,8 @@
     "message": "make_same.py: error: title: Unsupported title character '🛸' (U+1F6F8); choose a glyph in the bundled Latin, SC, or TC fonts"
   },
   "environment": {
-    "cpu_threads": 4,
-    "python": "3.13.5",
+    "cpu_threads": 10,
+    "python": "3.12",
     "runtime_dependencies": [
       "Python",
       "Pillow",
