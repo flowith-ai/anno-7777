@@ -65,7 +65,7 @@ class Shot:
                 g=self.group('ring','02 Orbital exchange',np.zeros(3),1.);self.ring=dock.build(g,self.stock)
         if 'globe' in base and lo<117.0 and hi>=17.4:
             import globe
-            p=self.group('globe','03 Trantor / entire city world',f.CP,f.RPLAN)
+            p=self.group('globe','03 Ecumenopolis / entire city world',f.CP,f.RPLAN)
             self.globe=globe.build(p)
         if 'city' in base and lo<57.05 and hi>=20.9:
             import city_stage

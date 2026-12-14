@@ -14,7 +14,7 @@ def structures(parent):
     tri=raw[:,:3].reshape(-1,3,3); flat=tri.reshape(-1,3)
     verts,iv=np.unique(np.around(flat,5),axis=0,return_inverse=True)
     verts[:,2]-=0.5*(verts[:,0]**2+verts[:,1]**2)/(RPLAN/CU)
-    ground=metal('Trantor • pavement and silt',(.029,.042,.046),(.123,.143,.143),.16,.61,.053,.56,.094)
+    ground=metal('Ecumenopolis • pavement and silt',(.029,.042,.046),(.123,.143,.143),.16,.61,.053,.56,.094)
     base=mesh('Outer urban shelf and curved ground',verts,iv.reshape(-1,3),[ground]);
     for p in base.data.polygons:p.use_smooth=True
     for g,row in enumerate(lots):

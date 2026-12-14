@@ -10,7 +10,7 @@ def shade(n,q):
     return n.vec('DOT_PRODUCT',normal(n,q),STARWARD)
 
 def base(parent):
-    m,n,e=emission('Trantor // lithosphere and power grid',(.11,.1,.1)); p=normal(n,n.nd('ShaderNodeTexCoord').outputs['Object']);
+    m,n,e=emission('Ecumenopolis // lithosphere and power grid',(.11,.1,.1)); p=normal(n,n.nd('ShaderNodeTexCoord').outputs['Object']);
     qi=n.nd('ShaderNodeTexNoise');n.use(p,qi.inputs['Vector']);qi.inputs['Scale'].default_value=6.7;qi.inputs['Detail'].default_value=3.;qi.inputs['Roughness'].default_value=.65
     x=n.vec('ADD',p,n.vec('SCALE',n.vec('SUBTRACT',qi.outputs['Color'],(.5,.5,.5)),.158))
     landmass=n.noise(x,2.65,5.7,.64,.33)
