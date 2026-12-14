@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "width": 2560,
+  "height": 1072,
+  "fps": 24,
+  "frames": 2880,
+  "approved_source": {
+    "title": "ANNO 7777 · 银河帝国 — Orbital Ascent",
+    "sha256": "fdfd51cac3310fa655cb663f6de770b93c8d2981fbbc5ae3ca7ac8b425ab5570"
+  },
+  "default_controls": {
+    "title": "ANNO 7777",
+    "subtitle": "银河帝国",
+    "accent_color": "#B89F84"
+  },
+  "segments": {
+    "S1": {
+      "start": 0,
+      "end": 1320,
+      "frames": 1320,
+      "file": "assets/master_cache/2560/S1.mp4",
+      "bytes": 70308141,
+      "sha256": "4d86ad34ca42fd9dc58b6fde95e0b6e0025ea89ddd65fc25ba937781c72fd305",
+      "packet_sha256": "30668a85fb54368dffb037cd49a07fa9ba925b7dca60b61e2722cba8397f66c1"
+    },
+    "S2": {
+      "start": 1320,
+      "end": 2448,
+      "frames": 1128,
+      "file": "assets/master_cache/2560/S2.mp4",
+      "bytes": 65562895,
+      "sha256": "f2b0c7f28a2f5b01d02a83cd0fe68af79711d739ce6fe9545c74ba14fbc497eb",
+      "packet_sha256": "0ae76795c7b499f1eb5bc9b1ba83db560f41b744a0ecc53b5d3791292adce271"
+    },
+    "S3": {
+      "start": 2448,
+      "end": 2698,
+      "frames": 250,
+      "file": "assets/master_cache/2560/S3.mp4",
+      "bytes": 14586939,
+      "sha256": "6e11394dc30af25839274e0b5cf437300e77965cda71db58a51c9782983d564d",
+      "packet_sha256": "0ce29ad3b7a15e94708c724284c3d40c0e3d7639988571f3e0b0459b9601fe72"
+    },
+    "S4": {
+      "start": 2698,
+      "end": 2880,
+      "frames": 182,
+      "file": "assets/master_cache/2560/S4_clean.mp4",
+      "bytes": 11622327,
+      "sha256": "a5c4ef98f178342db44e9ddfe7187d76898a93323671eced0ef3662c6de18f94",
+      "packet_sha256": "2c2829fb38aaf6d18d1197936cd6f69eb59c001c82b451cafa06865bf9590399"
+    }
+  },
+  "approved_title": {
+    "bytes": 6852986,
+    "sha256": "ea46a5e824a31bf94c1d68f0bc2e128536c0cbad04eab1fd53962c44a0808ed5",
+    "packet_sha256": "7b6474c1ed053606274da6c2c1f143335f4d24a8198edb16e401e48511236ec8"
+  },
+  "audio": {
+    "title": "Orbital Ascent (2)",
+    "bytes": 4733726,
+    "sha256": "ffb1797f0e433282297c1ada5590efb3efef5a18a20fe3b477deb2f898ae558f",
+    "packet_sha256": "aef0a05f153e6472508bf6871c4f2695ff8015386fa018e43ee69da0f3644e6b"
+  }
+}

@@ -1,0 +1,2 @@
+# Python 3.11+ and FFmpeg/FFprobe with libx264 on PATH. The runtime has no Blender or GPU dependency.
+Pillow>=10.2

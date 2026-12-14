@@ -1,0 +1,5 @@
+__pycache__/
+inputs.json
+out/
+scratch/
+*.blend1

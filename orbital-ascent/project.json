@@ -1,0 +1,177 @@
+{
+  "schema": 1,
+  "title": {
+    "en": "ANNO 7777 · Orbital Ascent",
+    "zh": "ANNO 7777 · 银河帝国 — Orbital Ascent"
+  },
+  "summary": {
+    "en": "Two minutes from a freighter’s screw to a spiral galaxy. Replace the two title lines and accent colour, then build the native 2560 × 1072 film offline.",
+    "zh": "从一颗螺丝到整个银河的两分钟一镜到底。替换两行片名和点缀色，离线输出 2560 × 1072 成片。"
+  },
+  "output": {
+    "kind": "video",
+    "aspectRatios": [
+      "160:67"
+    ],
+    "defaultAspectRatio": "160:67",
+    "seconds": {
+      "min": 120,
+      "max": 120
+    }
+  },
+  "tools": [
+    {
+      "name": "python",
+      "version": "3.11"
+    },
+    {
+      "name": "ffmpeg"
+    }
+  ],
+  "models": [],
+  "license": "remix-with-credit",
+  "provenance": {
+    "kind": "original",
+    "sources": [],
+    "assets": [
+      {
+        "kind": "video",
+        "name": "Approved Orbital Ascent picture and clean Blender ending",
+        "path": "assets/master_cache",
+        "license": "remix-with-credit"
+      },
+      {
+        "kind": "music",
+        "name": "Orbital Ascent (2) — approved AAC, for same-film remixes",
+        "path": "assets/approved_motion_audio.m4a",
+        "license": "remix-with-credit"
+      },
+      {
+        "kind": "font",
+        "name": "Orbital Title Han SC / TC (Noto Sans CJK subsets)",
+        "path": "assets/fonts/OrbitalTitleHan-SC.otf",
+        "license": "OFL-1.1"
+      },
+      {
+        "kind": "font",
+        "name": "Orbital Title Han TC (Noto Sans CJK subset)",
+        "path": "assets/fonts/OrbitalTitleHan-TC.otf",
+        "license": "OFL-1.1"
+      },
+      {
+        "kind": "font",
+        "name": "DejaVu Sans",
+        "path": "assets/fonts/DejaVuSans.ttf",
+        "license": "Bitstream-Vera"
+      }
+    ],
+    "changes": [
+      "Template adaptation of the approved procedural Blender film, with a freshly rendered title-free 182-frame ending.",
+      "CPU title layout and opacity curves match the Orbital Ascent title; exact early picture and score packet reuse."
+    ]
+  },
+  "preview": {
+    "poster": "review/poster.jpg",
+    "film": "review/final_1920.mp4"
+  },
+  "make": {
+    "inputs": [
+      {
+        "id": "title",
+        "type": "text",
+        "required": false,
+        "ask": "agent_decides",
+        "role": "content",
+        "portrays": [
+          "headline"
+        ],
+        "label": {
+          "en": "Title · first line",
+          "zh": "片名 · 第一行"
+        },
+        "hint": "One line of Latin, Simplified Chinese, or Traditional Chinese. Unsupported characters are rejected, and long lines are scaled to fit.",
+        "maxLength": 72,
+        "default": "ANNO 7777"
+      },
+      {
+        "id": "subtitle",
+        "type": "text",
+        "required": false,
+        "ask": "agent_decides",
+        "role": "content",
+        "portrays": [
+          "tagline"
+        ],
+        "label": {
+          "en": "Title · second line",
+          "zh": "片名 · 第二行"
+        },
+        "hint": "One line of Latin, Simplified Chinese, or Traditional Chinese. Unsupported characters are rejected, and long lines are scaled to fit.",
+        "maxLength": 72,
+        "default": "银河帝国"
+      },
+      {
+        "id": "accent_color",
+        "type": "color",
+        "required": false,
+        "ask": "agent_decides",
+        "role": "style",
+        "portrays": [
+          "brand_color"
+        ],
+        "label": {
+          "en": "End-title accent",
+          "zh": "片名点缀色"
+        },
+        "hint": "One #RRGGBB colour for the slash and two hairline rules, leaving the two neutral title lines in their original palette.",
+        "default": "#B89F84"
+      }
+    ],
+    "stages": [
+      {
+        "id": "master",
+        "title": {
+          "en": "Build the matching film",
+          "zh": "输出同款短片"
+        },
+        "tool": "claude_code_action",
+        "cost": "metered",
+        "does": "In this project folder run python3 kit/make_same.py once. It reads inputs.json, applies only the two lines and accent, validates glyphs and protected files, and writes out/final_2560.mp4 with Pillow and FFmpeg on CPU. The portable export contains the complete packet cache; the compact original canvas folder reuses the approved sibling movie. Hand over out/final_2560.mp4, out/title_2560.png and out/final_qc.json."
+      }
+    ],
+    "rules": {
+      "must": [
+        "Use the two supplied title lines and fit the native title safe area.",
+        "Keep the output at 2560 × 1072, 24 fps and 120 seconds. Copy the full locked soundtrack and the first 2,698 picture packets."
+      ],
+      "avoid": [
+        "Changing the approved timing, score, or Blender picture.",
+        "Installing or invoking Blender, using a GPU, downloading fonts or media, or calling a media model during a title-only build."
+      ]
+    },
+    "protected": [
+      "assets/master_cache/2560/ and the hashes in assets/master_cache/segments.json",
+      "assets/master_cache/title_default/",
+      "assets/approved_motion_audio.m4a",
+      "The title positions and animation in scripts/end_title.py"
+    ],
+    "checks": [
+      {
+        "id": "master-qc",
+        "check": "Exactly 2,880 frames at 24 fps and 120 seconds, at native 2560 × 1072, with the original 5,626 AAC packets.",
+        "how": "Inspect out/final_qc.json; full decode with python3 verify.py final --dir out --master-only."
+      },
+      {
+        "id": "layout",
+        "check": "Both title lines resolve and fit.",
+        "how": "Open out/title_2560.png and out/title_layout.json. An unsupported glyph prints its Unicode code point and aborts."
+      },
+      {
+        "id": "clips",
+        "check": "All first 2,698 H.264 packets match the protected cache.",
+        "how": "Check out/final_qc.json. Every shipped cache digest is checked by make.py."
+      }
+    ],
+    "category": "brand-motion"
+  }
+}

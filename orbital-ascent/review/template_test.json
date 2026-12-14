@@ -1,0 +1,78 @@
+{
+  "english": {
+    "controls": {
+      "title": "THE LAST MERIDIAN",
+      "subtitle": "A VOYAGE BEYOND THE RIM",
+      "accent_color": "#79CBD7"
+    },
+    "runtime_seconds": 41.656,
+    "locked_picture_packets": 2698,
+    "locked_aac_packets": 5626,
+    "frames": 2880,
+    "duration_seconds": 120.0,
+    "full_frame_decode_verified": true,
+    "faces": [
+      "DejaVu Sans"
+    ],
+    "video_sha256": "fbd2ae9c52f7aec5452a3c1912af12c614c3e81510a1d8ad1617a4cbf54ae95f"
+  },
+  "chinese_sc_and_tc": {
+    "controls": {
+      "title": "星海远征",
+      "subtitle": "銀河紀元",
+      "accent_color": "#E8AB66"
+    },
+    "runtime_seconds": 40.364,
+    "locked_picture_packets": 2698,
+    "locked_aac_packets": 5626,
+    "frames": 2880,
+    "duration_seconds": 120.0,
+    "full_frame_decode_verified": true,
+    "faces": [
+      "Noto Sans CJK SC",
+      "Noto Sans CJK TC"
+    ],
+    "video_sha256": "e1de562af2721c32707ccae41b18d5584e8c0e9e83ee06a8a7e58f2f5b5d1e32"
+  },
+  "approved_default": {
+    "controls": {
+      "title": "ANNO 7777",
+      "subtitle": "银河帝国",
+      "accent_color": "#B89F84"
+    },
+    "runtime_seconds": 34.366,
+    "locked_picture_packets": 2880,
+    "locked_aac_packets": 5626,
+    "frames": 2880,
+    "duration_seconds": 120.0,
+    "full_frame_decode_verified": true,
+    "faces": [
+      "DejaVu Sans",
+      "Noto Sans CJK SC"
+    ],
+    "video_sha256": "36586b3924361e7838b112f1362704725420deaea4a71f6cec4d9de5d082eb3c"
+  },
+  "unsupported_glyph": {
+    "input": "U+1F6F8",
+    "pass": true,
+    "exit_status": 2,
+    "film_config_unchanged": true,
+    "output_created": false,
+    "message": "make_same.py: error: title: Unsupported title character '🛸' (U+1F6F8); choose a glyph in the bundled Latin, SC, or TC fonts"
+  },
+  "environment": {
+    "cpu_threads": 4,
+    "python": "3.13.5",
+    "runtime_dependencies": [
+      "Python",
+      "Pillow",
+      "FFmpeg/FFprobe"
+    ],
+    "blender_invoked_in_title_runs": false,
+    "english_test_path_restricted_to": [
+      "ffmpeg",
+      "ffprobe"
+    ],
+    "full_frame_decode_included_in_times": true
+  }
+}
